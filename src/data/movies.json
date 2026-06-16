@@ -1,0 +1,1810 @@
+{
+  "movies": [
+    {
+      "title": "肖申克的救赎",
+      "director": {
+        "name": "弗兰克·德拉邦特",
+        "region": "美国"
+      },
+      "year": 1994,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.7,
+      "duration": 142,
+      "region": [
+        "美国"
+      ],
+      "summary": "银行家安迪因被误判杀害妻子而入狱，在肖申克监狱中用二十年完成了不可能的越狱，也救赎了狱友瑞德的人生。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "characters": [
+        {
+          "name": "安迪·杜佛兰",
+          "actor": "蒂姆·罗宾斯",
+          "bio": "年轻银行家，被冤枉谋杀妻子和情夫入狱。沉默寡言却内心坚定，用二十年时间在牢墙上凿出一条自由之路。"
+        },
+        {
+          "name": "瑞德",
+          "actor": "摩根·弗里曼",
+          "bio": "肖申克监狱的「采购员」，服刑四十年。最初认为希望是危险的东西，最终被安迪的信念所救赎。"
+        }
+      ]
+    },
+    {
+      "title": "霸王别姬",
+      "director": {
+        "name": "陈凯歌",
+        "region": "中国"
+      },
+      "year": 1993,
+      "genre": [
+        "剧情",
+        "爱情"
+      ],
+      "rating": 9.6,
+      "duration": 171,
+      "region": [
+        "中国",
+        "中国香港"
+      ],
+      "summary": "段小楼与程蝶衣从小在戏班学艺，合演《霸王别姬》名震京城。半个世纪的爱恨纠葛中，京剧的兴衰与时代的变迁交织成一部悲怆史诗。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjMzZjcwNzItNTYwZC00NzAxLWE3MmMtYmU3ZjdkMWMxNDMwXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "程蝶衣",
+          "actor": "张国荣",
+          "bio": "京剧名伶，从小被母亲切去第六指送入戏班。人戏不分，对师哥段小楼怀有超越兄弟的深情。"
+        },
+        {
+          "name": "段小楼",
+          "actor": "张丰毅",
+          "bio": "程蝶衣的师兄，台上是霸王，台下是个普通人。娶了菊仙，在时代洪流中不断妥协求生。"
+        }
+      ]
+    },
+    {
+      "title": "阿甘正传",
+      "director": {
+        "name": "罗伯特·泽米吉斯",
+        "region": "美国"
+      },
+      "year": 1994,
+      "genre": [
+        "剧情",
+        "喜剧"
+      ],
+      "rating": 9.5,
+      "duration": 142,
+      "region": [
+        "美国"
+      ],
+      "summary": "智商只有75的阿甘，凭着一股“跑下去“的傻劲，见证了美国战后三十年的重大历史事件，也始终爱着青梅竹马的珍妮。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "阿甘",
+          "actor": "汤姆·汉克斯",
+          "bio": "智商只有75的阿拉巴马男孩，凭着一股执着的傻劲成为橄榄球明星、越战英雄和亿万富翁。"
+        },
+        {
+          "name": "珍妮",
+          "actor": "罗宾·怀特",
+          "bio": "阿甘的青梅竹马，一生都在逃离童年的阴影。在反战运动和迷幻文化中迷失后，最终回到阿甘身边。"
+        }
+      ]
+    },
+    {
+      "title": "泰坦尼克号",
+      "director": {
+        "name": "詹姆斯·卡梅隆",
+        "region": "加拿大"
+      },
+      "year": 1997,
+      "genre": [
+        "爱情",
+        "灾难"
+      ],
+      "rating": 9.4,
+      "duration": 194,
+      "region": [
+        "美国"
+      ],
+      "summary": "穷画家杰克与贵族少女罗丝在泰坦尼克号首航中相遇相爱，巨轮撞上冰山后，杰克把生的希望留给了罗丝。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "characters": [
+        {
+          "name": "杰克·道森",
+          "actor": "莱昂纳多·迪卡普里奥",
+          "bio": "穷困潦倒却自由不羁的画家，靠赢得一张船票登上泰坦尼克号，在甲板上邂逅了罗丝。"
+        },
+        {
+          "name": "罗丝·迪威特",
+          "actor": "凯特·温斯莱特",
+          "bio": "上流社会的叛逆千金，厌恶虚伪的社交圈。杰克的到来让她找到了真正的自我。"
+        }
+      ]
+    },
+    {
+      "title": "千与千寻",
+      "director": {
+        "name": "宫崎骏",
+        "region": "日本"
+      },
+      "year": 2001,
+      "genre": [
+        "动画",
+        "奇幻"
+      ],
+      "rating": 9.4,
+      "duration": 125,
+      "region": [
+        "日本"
+      ],
+      "summary": "10岁的千寻随父母误入神灵世界，父母因贪吃变成了猪。为了救回父母，她在汤婆婆的浴场里打工，逐渐学会了勇敢与独立。",
+      "characters": [
+        {
+          "name": "千寻",
+          "actor": "柊瑠美（配音）",
+          "bio": "十岁的普通女孩，误入神灵世界后被迫在汤屋打工。从胆小怯懦成长为勇敢坚定的少女。"
+        },
+        {
+          "name": "白龙",
+          "actor": "入野自由（配音）",
+          "bio": "汤婆婆的弟子，真身是一条被填埋的河流。记得千寻的名字，默默守护着她。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+      "title": "美丽人生",
+      "director": {
+        "name": "罗伯托·贝尼尼",
+        "region": "意大利"
+      },
+      "year": 1997,
+      "genre": [
+        "剧情",
+        "喜剧",
+        "战争"
+      ],
+      "rating": 9.5,
+      "duration": 116,
+      "region": [
+        "意大利"
+      ],
+      "summary": "犹太青年圭多与多拉相爱并有了儿子约书亚，二战爆发后一家人被关进集中营。为了让儿子相信这只是场游戏，圭多编造了一个美丽的谎言。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+      "characters": [
+        {
+          "name": "圭多",
+          "actor": "罗伯托·贝尼尼",
+          "bio": "乐观幽默的犹太青年，用浪漫和想象力征服了多拉的心。在集中营里用游戏保护儿子的童真。"
+        },
+        {
+          "name": "多拉",
+          "actor": "尼可莱塔·布拉斯基",
+          "bio": "出身富裕家庭的教师，不顾家人反对嫁给圭多，自愿跟随丈夫和儿子进入集中营。"
+        }
+      ]
+    },
+    {
+      "title": "辛德勒的名单",
+      "director": {
+        "name": "史蒂文·斯皮尔伯格",
+        "region": "美国"
+      },
+      "year": 1993,
+      "genre": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "rating": 9.5,
+      "duration": 195,
+      "region": [
+        "美国"
+      ],
+      "summary": "二战期间，德国商人辛德勒目睹纳粹对犹太人的屠杀后，倾尽家财开出一份“生命名单“，拯救了1100多名犹太人的生命。",
+      "characters": [
+        {
+          "name": "奥斯卡·辛德勒",
+          "actor": "连姆·尼森",
+          "bio": "德国商人，起初只想借战争发财，目睹屠杀后倾尽家财开出一份拯救1100多人的生命名单。"
+        },
+        {
+          "name": "阿蒙·戈斯",
+          "actor": "拉尔夫·费因斯",
+          "bio": "纳粹集中营指挥官，残暴成性，随意射杀囚犯。是辛德勒的对照面——权力与疯狂。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg"
+    },
+    {
+      "title": "盗梦空间",
+      "director": {
+        "name": "克里斯托弗·诺兰",
+        "region": "英国"
+      },
+      "year": 2010,
+      "genre": [
+        "科幻",
+        "动作"
+      ],
+      "rating": 9.4,
+      "duration": 148,
+      "region": [
+        "美国",
+        "英国"
+      ],
+      "summary": "职业盗梦者柯布受命完成一项不可能的任务——在目标的深层潜意识中植入一个想法。多重梦境层层嵌套，现实与梦的边界逐渐模糊。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "柯布",
+          "actor": "莱昂纳多·迪卡普里奥",
+          "bio": "顶级梦境窃贼，因妻子梅尔之死背负深重愧疚。为了回家与孩子团聚，接受了「植入想法」的不可能任务。"
+        },
+        {
+          "name": "梅尔",
+          "actor": "玛丽昂·歌迪亚",
+          "bio": "柯布的亡妻，在梦境深处以破坏者的形象反复出现。她是柯布潜意识中无法放下的执念。"
+        }
+      ]
+    },
+    {
+      "title": "这个杀手不太冷",
+      "director": {
+        "name": "吕克·贝松",
+        "region": "法国"
+      },
+      "year": 1994,
+      "genre": [
+        "剧情",
+        "动作"
+      ],
+      "rating": 9.4,
+      "duration": 110,
+      "region": [
+        "法国"
+      ],
+      "summary": "职业杀手里昂收留了全家被杀害的12岁女孩玛蒂尔达，两人在纽约的公寓里相互取暖——他教她杀人，她教他生活。",
+      "characters": [
+        {
+          "name": "里昂",
+          "actor": "让·雷诺",
+          "bio": "独来独往的职业杀手，唯一的伙伴是一盆绿植。收留玛蒂尔达后，冰冷的外壳被一点点融化。"
+        },
+        {
+          "name": "玛蒂尔达",
+          "actor": "娜塔莉·波特曼",
+          "bio": "12岁女孩，全家被腐败警察杀害后求助于里昂。她教他识字，他教她生存。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGRkYTNhOWQtYmI0Ni00MjZhLWJmMzAtMTA2Mjg4NGNiNDU0XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg"
+    },
+    {
+      "title": "忠犬八公的故事",
+      "director": {
+        "name": "拉斯·霍尔斯道姆",
+        "region": "瑞典"
+      },
+      "year": 2009,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.4,
+      "duration": 93,
+      "region": [
+        "美国",
+        "英国"
+      ],
+      "summary": "大学教授帕克在小镇车站偶遇一只走失的秋田犬，取名“八公“。帕克去世后，八公每天傍晚准时出现在车站，一等就是九年。",
+      "characters": [
+        {
+          "name": "帕克教授",
+          "actor": "理查·基尔",
+          "bio": "大学教授，在车站捡到走失的秋田犬取名八公。每天和八公一起上下班，直到某天倒在课堂上。"
+        },
+        {
+          "name": "八公",
+          "actor": "秋田犬",
+          "bio": "一只忠诚的秋田犬。主人去世后，每天傍晚准时出现在车站等候，风雨无阻等了九年。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTU5NjYyYTgtZGQ3My00MzRhLThjNGYtZmVjN2JjYjhkMjhhXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+      "title": "十二怒汉",
+      "director": {
+        "name": "西德尼·吕美特",
+        "region": "美国"
+      },
+      "year": 1957,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.4,
+      "duration": 96,
+      "region": [
+        "美国"
+      ],
+      "summary": "一个贫民窟少年被控弑父，12名陪审员在闷热的房间里展开辩论。起初只有一人投“无罪“，一场关于偏见与正义的对话由此展开。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_QL75_UX380_CR0,11,380,562_.jpg",
+      "characters": [
+        {
+          "name": "8号陪审员",
+          "actor": "亨利·方达",
+          "bio": "十二人中唯一投「无罪」的人。并非确信少年无罪，而是认为「合理怀疑」不应被忽视。"
+        },
+        {
+          "name": "3号陪审员",
+          "actor": "李·科布",
+          "bio": "固执暴躁的陪审员，最后被说服。他的愤怒来自与自己儿子的矛盾——把私人情绪投射到了案件中。"
+        }
+      ]
+    },
+    {
+      "title": "教父",
+      "director": {
+        "name": "弗朗西斯·福特·科波拉",
+        "region": "美国"
+      },
+      "year": 1972,
+      "genre": [
+        "剧情",
+        "犯罪"
+      ],
+      "rating": 9.3,
+      "duration": 175,
+      "region": [
+        "美国"
+      ],
+      "summary": "维托·柯里昂是纽约最有权势的黑手党家族首领。三儿子迈克尔本不想涉足家族事务，却在一次次变故中走向了父亲的老路。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "迈克尔·柯里昂",
+          "actor": "阿尔·帕西诺",
+          "bio": "二战英雄，柯里昂家族的小儿子。本想远离家族事务，却在父亲遇刺后一步步走向黑暗王座。"
+        },
+        {
+          "name": "维托·柯里昂",
+          "actor": "马龙·白兰度",
+          "bio": "柯里昂家族首领，纽约最有势力的黑手党教父。用「我会给他一个无法拒绝的条件」统治帝国。"
+        }
+      ]
+    },
+    {
+      "title": "星际穿越",
+      "director": {
+        "name": "克里斯托弗·诺兰",
+        "region": "英国"
+      },
+      "year": 2014,
+      "genre": [
+        "科幻",
+        "冒险"
+      ],
+      "rating": 9.3,
+      "duration": 169,
+      "region": [
+        "美国",
+        "英国"
+      ],
+      "summary": "不远的未来地球环境恶化，前NASA飞行员库珀穿越虫洞寻找人类新家园。在黑洞边缘的一小时，等于地球上的七年。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "库珀",
+          "actor": "马修·麦康纳",
+          "bio": "前NASA飞行员，在地球末日出生的农民。为给儿女寻找新世界穿越虫洞，在五维空间里跨越时空传递信息。"
+        },
+        {
+          "name": "墨菲",
+          "actor": "麦肯吉·弗伊/杰西卡·查斯坦",
+          "bio": "库珀的女儿，因父亲离开而心怀怨恨。长大后成为物理学家，最终解开了父亲从黑洞传来的引力方程。"
+        }
+      ]
+    },
+    {
+      "title": "楚门的世界",
+      "director": {
+        "name": "彼得·威尔",
+        "region": "澳大利亚"
+      },
+      "year": 1998,
+      "genre": [
+        "剧情",
+        "科幻"
+      ],
+      "rating": 9.3,
+      "duration": 103,
+      "region": [
+        "美国"
+      ],
+      "summary": "楚门从出生起就活在一个巨大的摄影棚里，他的一切都是被安排的真人秀。当发现真相后，他决心走出这个虚假的世界。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "楚门",
+          "actor": "金·凯瑞",
+          "bio": "从出生起就是真人秀主角，整个小镇都是摄影棚。当他发现生活的破绽后，义无反顾地走向真实世界。"
+        },
+        {
+          "name": "克里斯托弗",
+          "actor": "艾德·哈里斯",
+          "bio": "真人秀的总导演，从楚门出生起就掌控他的一切。自认为给了楚门最好的世界，不愿放手。"
+        }
+      ]
+    },
+    {
+      "title": "海上钢琴师",
+      "director": {
+        "name": "朱塞佩·托纳多雷",
+        "region": "意大利"
+      },
+      "year": 1998,
+      "genre": [
+        "剧情",
+        "音乐"
+      ],
+      "rating": 9.3,
+      "duration": 165,
+      "region": [
+        "意大利"
+      ],
+      "summary": "1900年，一个婴儿被遗弃在豪华邮轮上，被锅炉工收养。他无师自通成为钢琴天才，却一生从未踏上过陆地。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDg0ZTU4YTItZTI3My00ODNjLTllMTYtMzI3ZWNjYjU1NGM1XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "1900",
+          "actor": "蒂姆·罗斯",
+          "bio": "被遗弃在邮轮上的孤儿，无师自通成为钢琴天才。一生未踏上陆地，因为陆地上有「太多的选择」。"
+        },
+        {
+          "name": "麦克斯",
+          "actor": "普路特·泰勒·文斯",
+          "bio": "小号手，1900最好的朋友。试图说服1900下船，最终成为这段传奇的唯一讲述者。"
+        }
+      ]
+    },
+    {
+      "title": "机器人总动员",
+      "director": {
+        "name": "安德鲁·斯坦顿",
+        "region": "美国"
+      },
+      "year": 2008,
+      "genre": [
+        "动画",
+        "科幻",
+        "冒险"
+      ],
+      "rating": 9.3,
+      "duration": 98,
+      "region": [
+        "美国"
+      ],
+      "summary": "公元2805年，地球上只剩一个清理垃圾的小机器人瓦力。探测机器人伊娃从天而降，瓦力坠入爱河，追随她踏上太空冒险。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzk0ZGMzMDYtMDJkYS00NTdhLWJlZWUtMTdhOTJkOTM3NDUwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "characters": [
+        {
+          "name": "瓦力",
+          "actor": "本·贝尔特（配音）",
+          "bio": "地球上最后一个垃圾清理机器人，独自工作了七百年。收集人类遗物，渴望陪伴，直到伊娃从天而降。"
+        },
+        {
+          "name": "伊娃",
+          "actor": "艾丽莎·奈特（配音）",
+          "bio": "先进探测机器人，被派往地球寻找植物。起初冷漠，被瓦力的纯真和执着打动。"
+        }
+      ]
+    },
+    {
+      "title": "三傻大闹宝莱坞",
+      "director": {
+        "name": "拉库马·希拉尼",
+        "region": "印度"
+      },
+      "year": 2009,
+      "genre": [
+        "剧情",
+        "喜剧"
+      ],
+      "rating": 9.2,
+      "duration": 170,
+      "region": [
+        "印度"
+      ],
+      "summary": "兰彻是帝国工程学院里最不按常理出牌的学生，他用热爱而非功利的态度对待学习，改变了好友法尔汉和拉朱的人生轨迹。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "兰彻",
+          "actor": "阿米尔·汗",
+          "bio": "帝国工程学院最不按常理出牌的学生，反对死记硬背，坚信「追求卓越，成功自然会追上你」。"
+        },
+        {
+          "name": "法尔汉",
+          "actor": "马达范",
+          "bio": "兰彻的好友，热爱野生动物摄影却被父亲逼迫学工程。在兰彻的鼓励下终于追随了自己的梦想。"
+        }
+      ]
+    },
+    {
+      "title": "放牛班的春天",
+      "director": {
+        "name": "克里斯托夫·巴拉蒂耶",
+        "region": "法国"
+      },
+      "year": 2004,
+      "genre": [
+        "剧情",
+        "音乐"
+      ],
+      "rating": 9.3,
+      "duration": 97,
+      "region": [
+        "法国",
+        "瑞士",
+        "德国"
+      ],
+      "summary": "失意的音乐家马修来到一所问题少年寄宿学校做代课老师，他用音乐打开了孩子们封闭的心门，组建了一支合唱团。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjE1ZWFmMjItNDE5Yy00OTEyLWIxMjQtMmU0MDYzMjU4NjMzXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "马修",
+          "actor": "杰拉尔·朱诺",
+          "bio": "失意的音乐家，到问题少年寄宿学校做代课老师。用音乐和耐心打开了孩子们封闭的心灵。"
+        },
+        {
+          "name": "皮埃尔",
+          "actor": "让-巴蒂斯特·莫尼耶",
+          "bio": "有天使面孔和天籁嗓音的叛逆少年，母亲独力抚养他。在马修的合唱团中找到了人生方向。"
+        }
+      ]
+    },
+    {
+      "title": "无间道",
+      "director": {
+        "name": "刘伟强",
+        "region": "中国香港"
+      },
+      "year": 2002,
+      "genre": [
+        "剧情",
+        "犯罪"
+      ],
+      "rating": 9.3,
+      "duration": 101,
+      "region": [
+        "中国香港"
+      ],
+      "summary": "警方卧底陈永仁与黑帮卧底刘建明，分别潜入对方组织多年。一场毒品交易后，双方都意识到——组织里有内鬼。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWZjNDdiOWUtZDI0Ni00YmY1LTk4MmYtM2Y0YTY3ZTc3OWFiXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "陈永仁",
+          "actor": "梁朝伟",
+          "bio": "警方安插在黑帮中的卧底，跟随韩琛多年。身份被内鬼威胁，在天台上说出了「我想做个好人」。"
+        },
+        {
+          "name": "刘建明",
+          "actor": "刘德华",
+          "bio": "黑帮安插在警队中的内鬼，步步高升成为高级督察。想做好人却发现自己的过去无法抹去。"
+        }
+      ]
+    },
+    {
+      "title": "熔炉",
+      "director": {
+        "name": "黄东赫",
+        "region": "韩国"
+      },
+      "year": 2011,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.3,
+      "duration": 125,
+      "region": [
+        "韩国"
+      ],
+      "summary": "来自首尔的哑语美术老师姜仁浩来到雾津一所聋哑学校任教，逐渐发现教职工对学生们长期实施的性侵暴行。他决定撕开黑暗。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNTc3NTg3M15BMl5BanBnXkFtZTgwMzc1MTAzMjE@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "姜仁浩",
+          "actor": "孔刘",
+          "bio": "来自首尔的哑语美术老师，初到雾津聋哑学校就发现了教职工对学生长期性侵的黑暗真相。"
+        },
+        {
+          "name": "徐宥真",
+          "actor": "郑有美",
+          "bio": "人权组织成员，与姜仁浩并肩为孩子们争取正义，面对整个城市权贵阶层的阻力。"
+        }
+      ]
+    },
+    {
+      "title": "大话西游之大圣娶亲",
+      "director": {
+        "name": "刘镇伟",
+        "region": "中国香港"
+      },
+      "year": 1995,
+      "genre": [
+        "喜剧",
+        "爱情",
+        "奇幻"
+      ],
+      "rating": 9.2,
+      "duration": 99,
+      "region": [
+        "中国香港"
+      ],
+      "summary": "至尊宝穿越回五百年前，本为救白晶晶却爱上了紫霞仙子。戴上金箍就无法拥抱你，放下金箍就无法保护你。",
+      "characters": [
+        {
+          "name": "至尊宝/孙悟空",
+          "actor": "周星驰",
+          "bio": "山贼头子，实为孙悟空转世。戴上金箍才能救紫霞，但戴上金箍就不能爱紫霞——这是最残酷的选择。"
+        },
+        {
+          "name": "紫霞仙子",
+          "actor": "朱茵",
+          "bio": "为寻如意郎君下凡的仙子，立下「能拔出紫青宝剑的就是我的意中人」的誓言。爱上了至尊宝，却等不到他。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BNWMzYzE5YjktYjBlYS00NGExLThkZDItMmNjOTg5YTM1NzFhXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+      "title": "活着",
+      "director": {
+        "name": "张艺谋",
+        "region": "中国"
+      },
+      "year": 1994,
+      "genre": [
+        "剧情",
+        "历史",
+        "家庭"
+      ],
+      "rating": 9.3,
+      "duration": 133,
+      "region": [
+        "中国",
+        "中国香港"
+      ],
+      "summary": "福贵本是地主家的纨绔少爷，因赌博输光家产，却阴差阳错躲过了土改。此后几十年里，他经历了战争、运动和家庭的一次次离散。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjZlNzNmMTktNzQzZC00YWI2LTkyMmYtMGYwZjhjNzA0MDU0XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "福贵",
+          "actor": "葛优",
+          "bio": "地主家的纨绔少爷，赌博输光家产后沦为皮影艺人。在内战、大跃进、文革中一次次失去亲人。"
+        },
+        {
+          "name": "家珍",
+          "actor": "巩俐",
+          "bio": "福贵的妻子，米行老板的千金。从富贵到贫贱，始终不离不弃，默默承受命运的一次次打击。"
+        }
+      ]
+    },
+    {
+      "title": "鬼子来了",
+      "director": {
+        "name": "姜文",
+        "region": "中国"
+      },
+      "year": 2000,
+      "genre": [
+        "剧情",
+        "历史",
+        "战争"
+      ],
+      "rating": 9.3,
+      "duration": 139,
+      "region": [
+        "中国"
+      ],
+      "summary": "抗日战争末期，河北挂甲台村的马大三被强塞了一个日本俘虏和一个翻译。全村人既不敢杀也不敢放，在恐惧与摇摆中走向荒诞的结局。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMzMTUwNjQwNl5BMl5BanBnXkFtZTcwMjk2NTgyMQ@@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "马大三",
+          "actor": "姜文",
+          "bio": "河北挂甲台村的普通农民，被游击队塞了一个日本俘虏。既不敢杀又不敢放，在荒诞中走向悲剧。"
+        },
+        {
+          "name": "花屋小三郎",
+          "actor": "香川照之",
+          "bio": "被俘的日本兵，起初一心求死，被村民的善良感化后反而不愿回到军队。"
+        }
+      ]
+    },
+    {
+      "title": "大闹天宫",
+      "director": {
+        "name": "万籁鸣",
+        "region": "中国"
+      },
+      "year": 1961,
+      "genre": [
+        "动画",
+        "奇幻"
+      ],
+      "rating": 9.3,
+      "duration": 114,
+      "region": [
+        "中国"
+      ],
+      "summary": "中国动画史上的巅峰之作。孙悟空龙宫借宝、天庭封官、大闹蟠桃会、大战天兵——从头到尾都是反抗与自由的狂欢。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWRiODEyNWItY2YwYy00ZjY0LWFjYTQtYmU4ZjY3YjlkZjVmXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "孙悟空",
+          "actor": "邱岳峰（配音）",
+          "bio": "花果山水帘洞美猴王，龙宫夺宝、大闹蟠桃会、大战十万天兵——从头到尾都是反抗与自由的化身。"
+        },
+        {
+          "name": "玉皇大帝",
+          "actor": "富润生（配音）",
+          "bio": "天庭之主，面对孙悟空的挑战时显得既威严又束手无策，代表了秩序的僵化与无力。"
+        }
+      ]
+    },
+    {
+      "title": "乱世佳人",
+      "director": {
+        "name": "维克多·弗莱明",
+        "region": "美国"
+      },
+      "year": 1939,
+      "genre": [
+        "剧情",
+        "爱情",
+        "历史"
+      ],
+      "rating": 9.3,
+      "duration": 238,
+      "region": [
+        "美国"
+      ],
+      "summary": "南北战争背景下，骄傲任性的南方庄园千金斯嘉丽在战火中失去了一切，却又一次次凭着自己的倔强站了起来。“明天又是新的一天。”",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmYxZTE3YzMtYmE2Yy00NmFlLTkzYTAtYTAzN2IzNDFkN2E0XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "斯嘉丽·奥哈拉",
+          "actor": "费雯·丽",
+          "bio": "南方庄园千金，美丽任性、倔强不屈。在战火中失去一切后一次次站起来，却错过了真正爱她的人。"
+        },
+        {
+          "name": "瑞德·巴特勒",
+          "actor": "克拉克·盖博",
+          "bio": "风流倜傥的投机商人，看透了斯嘉丽的本质却深爱着她。在一次次失望后终于选择离开。"
+        }
+      ]
+    },
+    {
+      "title": "触不可及",
+      "director": {
+        "name": "奥利维埃·纳卡什",
+        "region": "法国"
+      },
+      "year": 2011,
+      "genre": [
+        "剧情",
+        "喜剧"
+      ],
+      "rating": 9.3,
+      "duration": 112,
+      "region": [
+        "法国"
+      ],
+      "summary": "因跳伞事故瘫痪的白人富翁菲利普雇佣了刚从监狱出来的黑人青年德里斯做护工。两个来自完全不同世界的人，碰撞出了最真诚的友谊。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "菲利普",
+          "actor": "弗朗索瓦·克鲁塞",
+          "bio": "法国富翁，因跳伞事故全身瘫痪。厌倦了周围人的怜悯，被德里斯的大大咧咧和真诚打动。"
+        },
+        {
+          "name": "德里斯",
+          "actor": "奥马·希",
+          "bio": "塞纳河畔贫民区出身的黑人青年，刚从监狱出来。用乐观和幽默感染菲利普，成为彼此最真的朋友。"
+        }
+      ]
+    },
+    {
+      "title": "让子弹飞",
+      "director": {
+        "name": "姜文",
+        "region": "中国"
+      },
+      "year": 2010,
+      "genre": [
+        "剧情",
+        "喜剧",
+        "动作"
+      ],
+      "rating": 9,
+      "duration": 132,
+      "region": [
+        "中国",
+        "中国香港"
+      ],
+      "summary": "北洋年间，悍匪张麻子劫了县长马邦德的火车后冒名上任鹅城，与地方恶霸黄四郎展开了一场斗智斗勇的较量。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjI2NDQ5Mzg0NF5BMl5BanBnXkFtZTgwMDM3NjI2MDE@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "张麻子/张牧之",
+          "actor": "姜文",
+          "bio": "北洋年间的悍匪，劫了县长火车后冒名上任鹅城。要与恶霸黄四郎斗智斗勇，也要为百姓讨回公道。"
+        },
+        {
+          "name": "黄四郎",
+          "actor": "周润发",
+          "bio": "鹅城恶霸，靠贩卖烟土敛财，豢养替身和打手。与张麻子的较量是一场关于权力和人心的博弈。"
+        }
+      ]
+    },
+    {
+      "title": "控方证人",
+      "director": {
+        "name": "比利·怀尔德",
+        "region": "美国"
+      },
+      "year": 1957,
+      "genre": [
+        "剧情",
+        "悬疑",
+        "犯罪"
+      ],
+      "rating": 9.6,
+      "duration": 116,
+      "region": [
+        "美国"
+      ],
+      "summary": "伦敦著名律师威尔弗里德爵士为涉嫌谋杀富婆的沃尔辩护。庭审中，沃尔的妻子克莉丝汀竟作为控方证人出庭，一场精妙绝伦的法庭反转就此展开。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "威尔弗里德爵士",
+          "actor": "查尔斯·劳顿",
+          "bio": "伦敦著名辩护律师，大病初愈仍坚持出庭。在法庭上步步推理，揭开了精妙绝伦的反转真相。"
+        },
+        {
+          "name": "克莉丝汀",
+          "actor": "玛琳·黛德丽",
+          "bio": "嫌疑人沃尔的妻子，竟以控方证人身份出庭指控丈夫。她的证词背后藏着一个出人意料的计划。"
+        }
+      ]
+    },
+    {
+      "title": "天堂电影院",
+      "director": {
+        "name": "朱塞佩·托纳多雷",
+        "region": "意大利"
+      },
+      "year": 1988,
+      "genre": [
+        "剧情",
+        "爱情"
+      ],
+      "rating": 9.2,
+      "duration": 124,
+      "region": [
+        "意大利",
+        "法国"
+      ],
+      "summary": "意大利小镇上，男孩多多与电影院放映师阿尔弗雷多成了忘年交。在阿尔弗雷多的鼓励下，多多走出小镇追寻电影梦想，多年后回乡参加葬礼时收到了一份特殊的礼物。",
+      "characters": [
+        {
+          "name": "多多",
+          "actor": "萨尔瓦托雷·卡西奥/雅克·贝汉",
+          "bio": "意大利小镇的男孩，从小迷恋电影。在放映师阿尔弗雷多的鼓励下离开小镇，成为著名导演。"
+        },
+        {
+          "name": "阿尔弗雷多",
+          "actor": "菲利普·诺瓦雷",
+          "bio": "天堂电影院的放映师，多多的忘年交和精神父亲。失明后仍用智慧引导多多追寻更大的世界。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+      "title": "指环王3：王者无敌",
+      "director": {
+        "name": "彼得·杰克逊",
+        "region": "新西兰"
+      },
+      "year": 2003,
+      "genre": [
+        "奇幻",
+        "冒险",
+        "动作"
+      ],
+      "rating": 9.3,
+      "duration": 201,
+      "region": [
+        "新西兰",
+        "美国"
+      ],
+      "summary": "弗罗多和山姆深入魔多完成销毁至尊魔戒的使命，阿拉贡率领人类最后的军队在黑门前决战索伦。中土世界的命运在此一战。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "弗罗多",
+          "actor": "伊利亚·伍德",
+          "bio": "霍比特人，承担销毁至尊魔戒的使命。在前往末日火山的路上，魔戒的力量不断侵蚀他的意志。"
+        },
+        {
+          "name": "阿拉贡",
+          "actor": "维果·莫腾森",
+          "bio": "流亡的刚铎王位继承人，在黑门前率人类最后的军队向索伦宣战，为中土世界赢得最后的机会。"
+        }
+      ]
+    },
+    {
+      "title": "蝙蝠侠：黑暗骑士",
+      "director": {
+        "name": "克里斯托弗·诺兰",
+        "region": "英国"
+      },
+      "year": 2008,
+      "genre": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "rating": 9.2,
+      "duration": 152,
+      "region": [
+        "美国",
+        "英国"
+      ],
+      "summary": "蝙蝠侠联手检察官哈维·丹特打击哥谭市犯罪，却遭遇了不按任何规则出牌的小丑。混乱面前，英雄的底线受到了最极端的考验。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "布鲁斯·韦恩/蝙蝠侠",
+          "actor": "克里斯蒂安·贝尔",
+          "bio": "哥谭市的暗夜骑士，试图与检察官哈维联手消灭有组织犯罪，却被小丑的混乱哲学逼到了极限。"
+        },
+        {
+          "name": "小丑",
+          "actor": "希斯·莱杰",
+          "bio": "没有规则、没有目标的混沌化身。他不想要钱，只想证明在恐惧面前，任何人都会堕落。"
+        }
+      ]
+    },
+    {
+      "title": "龙猫",
+      "director": {
+        "name": "宫崎骏",
+        "region": "日本"
+      },
+      "year": 1988,
+      "genre": [
+        "动画",
+        "奇幻"
+      ],
+      "rating": 9.2,
+      "duration": 86,
+      "region": [
+        "日本"
+      ],
+      "summary": "小月和小梅随父亲搬到乡下，在一棵大樟树下发现了只有孩子才能看见的森林精灵龙猫。龙猫带着她们在月光下飞翔，在树顶眺望田野。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "小月",
+          "actor": "日高法子（配音）",
+          "bio": "11岁的姐姐，母亲生病住院后带着妹妹搬到乡下。坚强懂事，是龙猫最先信任的孩子。"
+        },
+        {
+          "name": "小梅",
+          "actor": "的场洋子（配音）",
+          "bio": "4岁的妹妹，好奇心旺盛，最先在大树下发现了小龙猫，也因此迷路引出了大龙猫。"
+        }
+      ]
+    },
+    {
+      "title": "搏击俱乐部",
+      "director": {
+        "name": "大卫·芬奇",
+        "region": "美国"
+      },
+      "year": 1999,
+      "genre": [
+        "剧情",
+        "动作",
+        "悬疑"
+      ],
+      "rating": 9.1,
+      "duration": 139,
+      "region": [
+        "美国",
+        "德国"
+      ],
+      "summary": "一个患有失眠症的都市白领遇到了肥皂商人泰勒，两人创建了一个地下搏击俱乐部。会员越来越多，泰勒的计划却远远超越了拳拳到肉的宣泄。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "characters": [
+        {
+          "name": "叙述者",
+          "actor": "爱德华·诺顿",
+          "bio": "失眠的都市白领，厌倦了消费主义的虚无生活。在飞机上遇到泰勒后，人生彻底失控。"
+        },
+        {
+          "name": "泰勒·德顿",
+          "actor": "布拉德·皮特",
+          "bio": "肥皂商人，反消费主义的激进领袖。他魅力十足、无所畏惧——直到最后揭示他的真实身份。"
+        }
+      ]
+    },
+    {
+      "title": "当幸福来敲门",
+      "director": {
+        "name": "加布里尔·穆奇诺",
+        "region": "意大利"
+      },
+      "year": 2006,
+      "genre": [
+        "剧情",
+        "传记"
+      ],
+      "rating": 9.2,
+      "duration": 117,
+      "region": [
+        "美国"
+      ],
+      "summary": "推销员克里斯用全部积蓄购入骨密度扫描仪却滞销，妻子离开、房东赶人，他带着5岁的儿子流落地铁站厕所。为了翻身，他争抢一个无薪的股票经纪人实习机会。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQ5NjQ0NDI3NF5BMl5BanBnXkFtZTcwNDI0MjEzMw@@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "克里斯·加德纳",
+          "actor": "威尔·史密斯",
+          "bio": "推销员，用全部积蓄买的骨密度扫描仪滞销，妻子离开、房东赶人。带着儿子争抢无薪实习机会，从不放弃。"
+        },
+        {
+          "name": "克里斯托弗",
+          "actor": "贾登·史密斯",
+          "bio": "克里斯5岁的儿子，跟着父亲流落街头、睡在地铁站厕所里，却用天真和信任给了父亲最大的力量。"
+        }
+      ]
+    },
+    {
+      "title": "飞屋环游记",
+      "director": {
+        "name": "彼特·道格特",
+        "region": "美国"
+      },
+      "year": 2009,
+      "genre": [
+        "动画",
+        "冒险",
+        "剧情"
+      ],
+      "rating": 9.1,
+      "duration": 96,
+      "region": [
+        "美国"
+      ],
+      "summary": "78岁的卡尔为了实现亡妻的遗愿，用成千上万个气球把老屋升上天空飞往南美洲。意外带上了一个8岁小胖墩罗素，两人在仙境瀑布边展开冒险。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNmI1ZTc5MWMtMDYyOS00ZDc2LTkzOTAtNjQ4NWIxNjYyNDgzXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "卡尔",
+          "actor": "爱德华·阿斯纳（配音）",
+          "bio": "78岁的老人，为了实现亡妻艾莉的遗愿，用气球把老屋升上天空飞往南美仙境瀑布。"
+        },
+        {
+          "name": "罗素",
+          "actor": "乔丹·长（配音）",
+          "bio": "8岁的小胖童子军，意外搭上了卡尔的飞行屋。用纯真和热情帮卡尔打开了封闭已久的心。"
+        }
+      ]
+    },
+    {
+      "title": "少年派的奇幻漂流",
+      "director": {
+        "name": "李安",
+        "region": "中国台湾"
+      },
+      "year": 2012,
+      "genre": [
+        "剧情",
+        "奇幻",
+        "冒险"
+      ],
+      "rating": 9.1,
+      "duration": 127,
+      "region": [
+        "美国",
+        "中国台湾",
+        "英国",
+        "加拿大"
+      ],
+      "summary": "16岁的印度少年派一家带着动物园的动物乘船移民加拿大，途中遭遇海难。派与一只孟加拉虎理查德·帕克在太平洋上漂了227天。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNTg2OTY2ODg5OF5BMl5BanBnXkFtZTcwODM5MTYxOA@@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "派",
+          "actor": "苏拉·沙玛",
+          "bio": "16岁的印度少年，一家带着动物乘船移民时遭遇海难。与一只孟加拉虎在太平洋上漂流了227天。"
+        },
+        {
+          "name": "理查德·帕克",
+          "actor": "孟加拉虎",
+          "bio": "与派同处救生艇的孟加拉虎，是派在茫茫大海上唯一的「伙伴」——既是威胁，也是活下去的理由。"
+        }
+      ]
+    },
+    {
+      "title": "怦然心动",
+      "director": {
+        "name": "罗伯·莱纳",
+        "region": "美国"
+      },
+      "year": 2010,
+      "genre": [
+        "剧情",
+        "爱情"
+      ],
+      "rating": 9.1,
+      "duration": 90,
+      "region": [
+        "美国"
+      ],
+      "summary": "二年级时朱莉对邻家男孩布莱斯一见钟情，此后六年里她追他躲。当布莱斯终于开始注意到朱莉时，朱莉却在重新思考——他到底值不值得我喜欢？",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTU2NjQ1Nzc4MF5BMl5BanBnXkFtZTcwNTM0NDk1Mw@@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "朱莉",
+          "actor": "玛德琳·卡罗尔",
+          "bio": "二年级时对邻家男孩一见钟情的姑娘，热爱爬梧桐树、养鸡。长大后开始独立思考——他到底值不值得喜欢？"
+        },
+        {
+          "name": "布莱斯",
+          "actor": "卡兰·麦克奥利菲",
+          "bio": "邻家男孩，起初觉得朱莉很烦人。在外公的引导下，终于看到了朱莉身上「如彩虹般绚丽」的光芒。"
+        }
+      ]
+    },
+    {
+      "title": "狮子王",
+      "director": {
+        "name": "罗杰·阿勒斯",
+        "region": "美国"
+      },
+      "year": 1994,
+      "genre": [
+        "动画",
+        "冒险",
+        "歌舞"
+      ],
+      "rating": 9.1,
+      "duration": 89,
+      "region": [
+        "美国"
+      ],
+      "summary": "小狮子辛巴被叔叔刀疤陷害，以为父亲的死是自己的错，逃离了荣耀大地。多年后在朋友们的鼓励下，他决定回去夺回本该属于自己的王位。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "辛巴",
+          "actor": "马修·布罗德里克（配音）",
+          "bio": "荣耀国的小王子，因叔叔刀疤的阴谋以为父亲是自己害死的，逃亡后在朋友鼓励下夺回王位。"
+        },
+        {
+          "name": "刀疤",
+          "actor": "杰瑞米·艾恩斯（配音）",
+          "bio": "辛巴的叔叔，嫉妒哥哥木法沙的王位，勾结鬣狗设下陷阱，篡夺了荣耀国的统治权。"
+        }
+      ]
+    },
+    {
+      "title": "闻香识女人",
+      "director": {
+        "name": "马丁·布莱斯特",
+        "region": "美国"
+      },
+      "year": 1992,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.1,
+      "duration": 157,
+      "region": [
+        "美国"
+      ],
+      "summary": "贫困高中生查理受雇在感恩节照顾脾气暴躁的盲人退役中校弗兰克。弗兰克带着查理去纽约进行“最后的狂欢“——一顿大餐、一辆法拉利、一曲探戈。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzc5ODg2NzMtYTQ4MS00MWFiLWI5NWMtNWNkODNmZjE0ZGVjXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "弗兰克中校",
+          "actor": "阿尔·帕西诺",
+          "bio": "退役盲人军官，脾气暴躁、酗酒好色。计划去纽约进行「最后的狂欢」后了结此生，却被查理改变。"
+        },
+        {
+          "name": "查理",
+          "actor": "克里斯·奥唐纳",
+          "bio": "贫困高中生，感恩节打工照顾弗兰克。在学校事件中被要求出卖朋友，弗兰克为他做了一场震撼全校的辩护。"
+        }
+      ]
+    },
+    {
+      "title": "钢琴家",
+      "director": {
+        "name": "罗曼·波兰斯基",
+        "region": "法国"
+      },
+      "year": 2002,
+      "genre": [
+        "剧情",
+        "音乐",
+        "战争"
+      ],
+      "rating": 9.2,
+      "duration": 150,
+      "region": [
+        "法国",
+        "德国",
+        "英国",
+        "波兰"
+      ],
+      "summary": "波兰犹太钢琴家斯普尔曼在二战华沙的废墟中东躲西藏，靠朋友的帮助和一个德国军官的恻隐之心活了下来。他坐在钢琴前的那一刻，音乐超越了战争。",
+      "characters": [
+        {
+          "name": "斯普尔曼",
+          "actor": "阿德里安·布罗迪",
+          "bio": "波兰犹太钢琴家，二战中华沙被毁、家人离散。在废墟中东躲西藏，靠一位德国军官的怜悯活了下来。"
+        },
+        {
+          "name": "维尔姆·霍森菲尔德",
+          "actor": "托马斯·克莱舒曼",
+          "bio": "德国军官，在废墟中发现饥饿的斯普尔曼，给他食物和藏身之所。战后死于苏联战俘营。"
+        }
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjEwNmEwYjgtNTk3ZC00NjljLTg5ZDctZTY3ZGQwZjRkZmQxXkEyXkFqcGc@._V1_QL75_UY562_CR14,0,380,562_.jpg"
+    },
+    {
+      "title": "指环王2：双塔奇兵",
+      "director": {
+        "name": "彼得·杰克逊",
+        "region": "新西兰"
+      },
+      "year": 2002,
+      "genre": [
+        "奇幻",
+        "冒险",
+        "动作"
+      ],
+      "rating": 9.2,
+      "duration": 179,
+      "region": [
+        "新西兰",
+        "美国"
+      ],
+      "summary": "护戒小队分散三路：弗罗多继续向魔多前进，阿拉贡等人前往洛汗王国抵抗萨鲁曼的大军，树人向艾辛格进军。圣盔谷之战成为中土历史上最壮烈的守城战。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+      "characters": [
+        {
+          "name": "弗罗多",
+          "actor": "伊利亚·伍德",
+          "bio": "继续向魔多前进的霍比特人，途中收服了被魔戒腐蚀的咕噜作为向导，考验着他最后的信任。"
+        },
+        {
+          "name": "阿拉贡",
+          "actor": "维果·莫腾森",
+          "bio": "带领人类前往洛汗王国抵抗萨鲁曼大军，在圣盔谷之战中率骑兵冲锋扭转战局。"
+        }
+      ]
+    },
+    {
+      "title": "指环王1：护戒使者",
+      "director": {
+        "name": "彼得·杰克逊",
+        "region": "新西兰"
+      },
+      "year": 2001,
+      "genre": [
+        "奇幻",
+        "冒险",
+        "动作"
+      ],
+      "rating": 9.1,
+      "duration": 178,
+      "region": [
+        "新西兰",
+        "美国"
+      ],
+      "summary": "霍比特人弗罗多继承了一枚至尊魔戒，必须在中土被黑暗吞没之前将其投入末日火山的烈焰中销毁。九人护戒小队从瑞文戴尔出发，踏上了没有回头路的旅程。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+      "characters": [
+        {
+          "name": "弗罗多",
+          "actor": "伊利亚·伍德",
+          "bio": "霍比特人，继承了比尔博的至尊魔戒，必须将它送到末日火山销毁。九人护戒小队由此出发。"
+        },
+        {
+          "name": "甘道夫",
+          "actor": "伊恩·麦克莱恩",
+          "bio": "灰袍巫师，最早发现魔戒真相的智者。在摩瑞亚矿坑中与炎魔搏斗坠落，为同伴争取逃脱的机会。"
+        }
+      ]
+    },
+    {
+      "title": "教父2",
+      "director": {
+        "name": "弗朗西斯·福特·科波拉",
+        "region": "美国"
+      },
+      "year": 1974,
+      "genre": [
+        "剧情",
+        "犯罪"
+      ],
+      "rating": 9.2,
+      "duration": 202,
+      "region": [
+        "美国"
+      ],
+      "summary": "两条时间线交织：年轻的维托·柯里昂从西西里移民到纽约，一步步建立家族帝国；他的儿子迈克尔在父亲去世后成为新教父，却越来越孤独。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "characters": [
+        {
+          "name": "迈克尔·柯里昂",
+          "actor": "阿尔·帕西诺",
+          "bio": "新教父，在内华达扩展家族帝国，却越来越孤独冷酷。为了家族利益不惜做出无法挽回的决定。"
+        },
+        {
+          "name": "维托·柯里昂（青年）",
+          "actor": "罗伯特·德尼罗",
+          "bio": "从西西里移民到纽约的年轻人，一步步建立起柯里昂家族的地下帝国，成为一代教父。"
+        }
+      ]
+    },
+    {
+      "title": "天空之城",
+      "director": {
+        "name": "宫崎骏",
+        "region": "日本"
+      },
+      "year": 1986,
+      "genre": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "rating": 9.1,
+      "duration": 124,
+      "region": [
+        "日本"
+      ],
+      "summary": "少女希达从空中坠落，被矿工少年巴鲁接住。她胸前神秘的飞行石引来了军队和海盗的追逐，两人一起寻找传说中漂浮在云端的天空之城拉普达。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjcyMjg2MzktNjg4YS00MjQzLTg0YWQtMjUyZDk2Y2Y0YzZjXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "巴鲁",
+          "actor": "田中真弓（配音）",
+          "bio": "矿工少年，在矿坑值夜班时接住了从天空坠落的希达。勇敢善良，一心寻找传说中的天空之城。"
+        },
+        {
+          "name": "希达",
+          "actor": "横泽启子（配音）",
+          "bio": "拉普达王族后裔，胸前的飞行石是打开天空之城的钥匙。被军方和海盗双方追捕。"
+        }
+      ]
+    },
+    {
+      "title": "沉默的羔羊",
+      "director": {
+        "name": "乔纳森·戴米",
+        "region": "美国"
+      },
+      "year": 1991,
+      "genre": [
+        "剧情",
+        "犯罪",
+        "惊悚"
+      ],
+      "rating": 8.9,
+      "duration": 118,
+      "region": [
+        "美国"
+      ],
+      "summary": "实习特工克拉丽丝为追踪连环杀手“野牛比尔“，求助于被关在精神病院高戒备牢房里的食人魔汉尼拔医生。两人之间的对话是一场猫鼠游戏般的心理博弈。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "克拉丽丝",
+          "actor": "朱迪·福斯特",
+          "bio": "FBI实习特工，为追踪连环杀手向汉尼拔求助。童年的羔羊尖叫声是她心中无法安放的创伤。"
+        },
+        {
+          "name": "汉尼拔·莱克特",
+          "actor": "安东尼·霍普金斯",
+          "bio": "精神病院里的食人魔天才，用精妙的心理博弈引导克拉丽丝接近真相——「你好，克拉丽丝」。"
+        }
+      ]
+    },
+    {
+      "title": "拯救大兵瑞恩",
+      "director": {
+        "name": "史蒂文·斯皮尔伯格",
+        "region": "美国"
+      },
+      "year": 1998,
+      "genre": [
+        "剧情",
+        "战争"
+      ],
+      "rating": 9.1,
+      "duration": 169,
+      "region": [
+        "美国"
+      ],
+      "summary": "诺曼底登陆后，瑞恩家的四个儿子中三个战死。米勒上尉奉命率领一支八人小队深入德军腹地，寻找唯一幸存的第四个儿子詹姆斯·瑞恩，带他回家。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "米勒上尉",
+          "actor": "汤姆·汉克斯",
+          "bio": "二战连长，诺曼底登陆幸存者。奉命率八人小队深入敌后寻找瑞恩，手在发抖却从不动摇。"
+        },
+        {
+          "name": "詹姆斯·瑞恩",
+          "actor": "马特·达蒙",
+          "bio": "瑞恩家四兄弟中唯一幸存的伞兵，在法国前线坚守阵地，不愿抛下战友离开。"
+        }
+      ]
+    },
+    {
+      "title": "素媛",
+      "director": {
+        "name": "李濬益",
+        "region": "韩国"
+      },
+      "year": 2013,
+      "genre": [
+        "剧情",
+        "家庭"
+      ],
+      "rating": 9.3,
+      "duration": 122,
+      "region": [
+        "韩国"
+      ],
+      "summary": "一个雨天的上学路上，8岁的素媛遭遇了残忍的性侵。此后，父母和身边的人用各自的方式，帮助这个破碎的小女孩一步步走出阴影。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzBiMDNhOWMtMTI0ZC00MjUxLTk0NzYtYzQxZGRjMjFmNDA3XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "素媛",
+          "actor": "李甄",
+          "bio": "8岁女孩，一个雨天上学路上遭遇残忍性侵。手术后带着人工排便袋生活，用画笔和坚强一点点走出阴影。"
+        },
+        {
+          "name": "素媛父亲",
+          "actor": "薛景求",
+          "bio": "普通工厂工人，女儿出事后自责没能保护好她。穿上「可可梦」玩偶服，默默陪伴女儿走过最黑暗的日子。"
+        }
+      ]
+    },
+    {
+      "title": "死亡诗社",
+      "director": {
+        "name": "彼得·威尔",
+        "region": "澳大利亚"
+      },
+      "year": 1989,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 9.1,
+      "duration": 128,
+      "region": [
+        "美国"
+      ],
+      "summary": "威尔顿预科学院的新英语老师基廷用诗歌和自由精神唤醒了学生们被压抑的心灵，鼓励他们“Seize the day”。少年们重建了“死亡诗社“，但悲剧悄然而至。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMDYwNGVlY2ItMWYxMS00YjZiLWE5MTAtYWM5NWQ2ZWJjY2Q3XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "基廷老师",
+          "actor": "罗宾·威廉姆斯",
+          "bio": "威尔顿学院的新英语老师，用诗歌和「站上课桌」的方式唤醒学生被压抑的灵魂。Carpe diem——把握当下。"
+        },
+        {
+          "name": "尼尔",
+          "actor": "罗伯特·肖恩·莱纳德",
+          "bio": "成绩优秀的学生，热爱表演却被父亲强制要求学医。在父亲的绝对权威下做出了最悲壮的选择。"
+        }
+      ]
+    },
+    {
+      "title": "黑客帝国",
+      "director": {
+        "name": "莉莉·沃卓斯基",
+        "region": "美国"
+      },
+      "year": 1999,
+      "genre": [
+        "科幻",
+        "动作"
+      ],
+      "rating": 9.1,
+      "duration": 136,
+      "region": [
+        "美国",
+        "澳大利亚"
+      ],
+      "summary": "程序猿尼奥发现自己生活的世界只是一个名为“矩阵“的虚拟程序，真实的人类被机器奴役在营养液中。吃下红色药丸后，他看到了真实世界的荒漠。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+      "characters": [
+        {
+          "name": "尼奥",
+          "actor": "基努·里维斯",
+          "bio": "白天是程序员，夜晚是黑客。吃下红色药丸后发现现实只是矩阵程序，他是预言中的「救世主」。"
+        },
+        {
+          "name": "崔妮蒂",
+          "actor": "凯瑞-安·莫斯",
+          "bio": "反抗军战士，坚信尼奥是救世主。她的吻在尼奥濒死时将他唤醒——「矩阵不能告诉你你是谁」。"
+        }
+      ]
+    },
+    {
+      "title": "饮食男女",
+      "director": {
+        "name": "李安",
+        "region": "中国台湾"
+      },
+      "year": 1994,
+      "genre": [
+        "剧情",
+        "家庭"
+      ],
+      "rating": 9.2,
+      "duration": 124,
+      "region": [
+        "中国台湾",
+        "美国"
+      ],
+      "summary": "退休名厨老朱独自抚养三个女儿，每周日的家宴是全家人唯一的纽带。一道道精美菜肴之间，藏着每个人不愿说出口的秘密。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmZjMDNiOTgtYjBjMi00OWU0LThkYTAtNjgyOTliNTgzN2M3XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "老朱",
+          "actor": "郎雄",
+          "bio": "退休名厨，每周日做一桌精美菜肴等三个女儿回家吃饭。味觉突然丧失，象征着这个家正在失去联系。"
+        },
+        {
+          "name": "朱家倩",
+          "actor": "吴倩莲",
+          "bio": "二女儿，航空公司主管，最像父亲也最叛逆。看似最不可能留下的她，最终守住了老宅和周日的家宴。"
+        }
+      ]
+    },
+    {
+      "title": "疯狂动物城",
+      "director": {
+        "name": "拜伦·霍华德",
+        "region": "美国"
+      },
+      "year": 2016,
+      "genre": [
+        "动画",
+        "冒险",
+        "喜剧"
+      ],
+      "rating": 9.2,
+      "duration": 109,
+      "region": [
+        "美国"
+      ],
+      "summary": "兔子朱迪从小梦想当警察，来到动物城后却只能做开罚单的差事。她抓住机会调查一桩神秘失踪案，和狐狸尼克结成搭档揭开了一个大阴谋。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTMyMjEyNzIzMV5BMl5BanBnXkFtZTgwNzIyNjU0NzE@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "朱迪",
+          "actor": "金妮弗·古德温（配音）",
+          "bio": "从小梦想当警察的兔子，以第一名成绩从警校毕业。被分配做交通协管，主动调查失踪案证明自己。"
+        },
+        {
+          "name": "尼克",
+          "actor": "杰森·贝特曼（配音）",
+          "bio": "街头混混狐狸，被朱迪「胁迫」搭档破案。看似玩世不恭，实则童年因偏见受过深深的伤。"
+        }
+      ]
+    },
+    {
+      "title": "罗马假日",
+      "director": {
+        "name": "威廉·惠勒",
+        "region": "美国"
+      },
+      "year": 1953,
+      "genre": [
+        "喜剧",
+        "爱情"
+      ],
+      "rating": 9.1,
+      "duration": 118,
+      "region": [
+        "美国"
+      ],
+      "summary": "厌烦了王室繁文缛节的安妮公主在罗马街头邂逅了美国记者乔，两人骑着摩托车穿越大街小巷，度过了童话般的一天。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGE5MTA2NDUtYTQ3Yi00YzM4LWJlODItNDE1ZTRjYjY0M2E5XkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "安妮公主",
+          "actor": "奥黛丽·赫本",
+          "bio": "欧洲某国的公主，厌倦了繁文缛节偷偷溜出大使馆，在罗马街头骑着Vespa度过了人生最自由的一天。"
+        },
+        {
+          "name": "乔·布莱德利",
+          "actor": "格里高利·派克",
+          "bio": "美国记者，偶然遇到出逃的公主。本想偷拍独家新闻，却在这一天里真正爱上了她。"
+        }
+      ]
+    },
+    {
+      "title": "哈尔的移动城堡",
+      "director": {
+        "name": "宫崎骏",
+        "region": "日本"
+      },
+      "year": 2004,
+      "genre": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "rating": 9.1,
+      "duration": 119,
+      "region": [
+        "日本"
+      ],
+      "summary": "帽子店女孩苏菲被荒野女巫变成了90岁的老太婆，逃入荒野后住进了魔法师哈尔那座蒸汽驱动、在荒原上行走的移动城堡里。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTY1OTg0MjE3MV5BMl5BanBnXkFtZTcwNTUxMTkyMQ@@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "苏菲",
+          "actor": "倍赏千惠子（配音）",
+          "bio": "帽子店女孩，被荒野女巫诅咒变成90岁老太婆。在哈尔的移动城堡中做清洁工，用善良解开了所有诅咒。"
+        },
+        {
+          "name": "哈尔",
+          "actor": "木村拓哉（配音）",
+          "bio": "天才魔法师，外表英俊却内心怯懦。把心脏交给了流星路西法，直到苏菲帮他找回了勇气。"
+        }
+      ]
+    },
+    {
+      "title": "我不是药神",
+      "director": {
+        "name": "文牧野",
+        "region": "中国"
+      },
+      "year": 2018,
+      "genre": [
+        "剧情",
+        "喜剧"
+      ],
+      "rating": 9,
+      "duration": 117,
+      "region": [
+        "中国"
+      ],
+      "summary": "保健品店主程勇为了赚钱从印度走私低价仿制药，却意外成为白血病患者眼中的“药神“。当法律与生命冲突时，他该如何抉择。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTQ4YWZiOWUtYWI4Ny00ODljLWE3N2MtMDUxOGJkNTg4ZjkwXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "程勇",
+          "actor": "徐峥",
+          "bio": "保健品店主，起初为赚钱从印度走私低价仿制药。看到病人们的绝望后，宁愿坐牢也要继续卖药。"
+        },
+        {
+          "name": "吕受益",
+          "actor": "王传君",
+          "bio": "白血病患者，最先找到程勇请求代购印度药。笑容温暖，最终因断药而选择离开。"
+        }
+      ]
+    },
+    {
+      "title": "看不见的客人",
+      "director": {
+        "name": "奥里奥尔·保罗",
+        "region": "西班牙"
+      },
+      "year": 2016,
+      "genre": [
+        "悬疑",
+        "犯罪"
+      ],
+      "rating": 8.8,
+      "duration": 106,
+      "region": [
+        "西班牙"
+      ],
+      "summary": "企业家阿德里安被控谋杀情妇，他请来顶级律师为自己辩护。一夜之间，双方一次次推倒重来，真相在层层反转中逐步浮出水面。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzZmOTc5ZjctMzAyZC00YmM1LThmNWUtM2UxNzFjMDcyYjAzXkEyXkFqcGc@._V1_SX300.jpg",
+      "characters": [
+        {
+          "name": "阿德里安",
+          "actor": "马里奥·卡萨斯",
+          "bio": "成功企业家，被控谋杀情妇。在律师面前一次次坦白又一次次推翻，真相藏在层层谎言之下。"
+        },
+        {
+          "name": "弗吉尼亚·古德曼",
+          "actor": "芭芭拉·蓝妮",
+          "bio": "顶级辩护律师，一夜之间帮阿德里安准备证词。她对真相的追问比法庭更步步紧逼。"
+        }
+      ]
+    },
+    {
+      "title": "猫鼠游戏",
+      "director": {
+        "name": "史蒂文·斯皮尔伯格",
+        "region": "美国"
+      },
+      "year": 2002,
+      "genre": [
+        "剧情",
+        "犯罪",
+        "传记"
+      ],
+      "rating": 9.1,
+      "duration": 141,
+      "region": [
+        "美国",
+        "加拿大"
+      ],
+      "summary": "16岁的弗兰克·阿巴内尔在父母离异后出走，靠伪造支票和假冒身份（飞行员、医生、律师）成为FBI史上最年轻的头号通缉犯。探员卡尔花了数年追捕这个天才骗子。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2._V1_QL75_UX380_CR0,0,380,562_.jpg",
+      "characters": [
+        {
+          "name": "弗兰克·阿巴内尔",
+          "actor": "莱昂纳多·迪卡普里奥",
+          "bio": "16岁的天才骗子，伪造支票骗取数百万，假冒飞行员、医生和律师，成为FBI史上最年轻的通缉犯。"
+        },
+        {
+          "name": "卡尔·汉拉蒂",
+          "actor": "汤姆·汉克斯",
+          "bio": "FBI探员，花了数年追捕弗兰克。两人之间从猫鼠对手变成了某种奇特的理解和尊重。"
+        }
+      ]
+    },
+    {
+      "title": "心灵捕手",
+      "director": {
+        "name": "格斯·范·桑特",
+        "region": "美国"
+      },
+      "year": 1997,
+      "genre": [
+        "剧情"
+      ],
+      "rating": 8.9,
+      "duration": 126,
+      "region": [
+        "美国"
+      ],
+      "summary": "麻省理工学院的清洁工威尔是个数学天才，却用叛逆和暴力把自己封闭起来。心理医生肖恩用真诚的对话，帮他走出了童年的阴影。",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDdjZGQ5YzEtNTc2My00Mjc0LWFlMTctYzkwMzZlNzdiZWYzXkEyXkFqcGc@._V1_QL75_UX380_CR0,9,380,562_.jpg",
+      "characters": [
+        {
+          "name": "威尔",
+          "actor": "马特·达蒙",
+          "bio": "麻省理工的清洁工，数学天才却叛逆自闭。用攻击性的外壳保护内心被虐待的童年创伤。"
+        },
+        {
+          "name": "肖恩",
+          "actor": "罗宾·威廉姆斯",
+          "bio": "心理医生，用真诚和自身丧妻的伤痛打开威尔的心防。「这不是你的错」——说了十遍，威尔终于崩溃大哭。"
+        }
+      ]
+    }
+  ]
+}
